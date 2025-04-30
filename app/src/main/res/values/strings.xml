@@ -1,0 +1,208 @@
+<resources>
+    <string name="app_name">WealthNest</string>
+
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <!-- Other existing strings -->
+    <string name="prev_month">Previous Month</string>
+    <string name="next_month">Next Month</string>
+    <string name="calculate_total">Calculate Total</string>
+
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem...
+    </string>
+
+    <!-- Expense Categories with Emojis -->
+    <string-array name="expense_categories">
+        <item>&#x1F354; Food</item> <!-- 🍔 -->
+        <item>&#x1F695; Transport</item> <!-- 🚕 -->
+        <item>&#x1F3AD; Entertainment</item> <!-- 🎭 -->
+        <item>&#x1F6CD; Shopping</item> <!-- 🛍️ -->
+        <item>&#x1F3E5; Medical</item> <!-- 🏥 -->
+        <item>&#x1F4A1; Utilities</item> <!-- 💡 -->
+        <item>&#x1F3E0; Rent</item> <!-- 🏠 -->
+        <item>&#x1F4B3; EMI</item> <!-- 💳 -->
+        <item>&#x1F4B1; Bonus</item> <!-- 💱 -->
+        <item>&#x1F4DA; Academic Fees</item> <!-- 📚 -->
+        <item>&#x1F50C; Electric Bill</item> <!-- 🔌 -->
+        <item>&#x1F4FA; TV Bill</item> <!-- 📺 -->
+        <item>&#x1F4F1; Mobile Recharge</item> <!-- 📱 -->
+        <item>&#x1F4E2; Internet Bill</item> <!-- 📡 -->
+        <item>&#x1F4B9; Loan Payments</item> <!-- 💹 -->
+        <item>&#x1F6E0; Home Maintenance</item> <!-- 🛠️ -->
+        <item>&#x1F539; Other</item> <!-- 🔹 -->
+    </string-array>
+
+    <!-- Subcategories for Food -->
+    <string-array name="subcategory_food">
+        <item>🛒 Grocery</item>
+        <item>🍽️ Restaurant</item>
+        <item>🏠 Delivery</item>
+        <item>☕ Tea/Coffee</item>
+        <item>🍿 Snacks</item>
+        <item>🍱 Takeout</item>
+    </string-array>
+
+    <!-- Subcategories for Transport -->
+    <string-array name="subcategory_transport">
+        <item>🛺 Auto Rickshaw</item>
+        <item>🚌 Bus</item>
+        <item>🚇 Metro / Train</item>
+        <item>🚖 Cab / Taxi</item>
+        <item>⛽ Fuel</item>
+        <item>✈️ Flight</item>
+        <item>🅿️ Toll  Parking</item>
+        <item>🚢 Ferry / Boat</item>
+    </string-array>
+
+    <!-- Subcategories for Entertainment -->
+    <string-array name="subcategory_entertainment">
+        <item>🎬 Movies</item>
+        <item>📺 Streaming Subscriptions</item>
+        <item>🎟️ Events / Concerts</item>
+        <item>🕹️ Gaming</item>
+        <item>🪁 Hobbies</item>
+        <item>🎡 Theme Parks</item>
+    </string-array>
+
+    <!-- Subcategories for Shopping -->
+    <string-array name="subcategory_shopping">
+        <item>👗 Clothing</item>
+        <item>💻 Electronics</item>
+        <item>🏡 Home Decor</item>
+        <item>🎁 Gifts</item>
+        <item>💅 Personal Care</item>
+        <item>🛒 Online Shopping</item>
+    </string-array>
+
+    <!-- Subcategories for Medical -->
+    <string-array name="subcategory_medical">
+        <item>🩺 Doctor Consultation</item>
+        <item>💊 Medicines</item>
+        <item>🔬 Diagnostics</item>
+        <item>🏥 Health Insurance</item>
+        <item>🚑 Emergency Care</item>
+    </string-array>
+
+    <!-- Subcategories for Utilities -->
+    <string-array name="subcategory_utilities">
+        <item>🔌 Electricity Bill</item>
+        <item>📡 Internet Bill</item>
+        <item>📱 Phone Recharge</item>
+        <item>💧 Water Bill</item>
+        <item>📺 TV Bill</item>
+        <item>🗑️ Garbage Collection</item>
+    </string-array>
+
+    <!-- Subcategories for Rent -->
+    <string-array name="subcategory_rent">
+        <item>🏠 House Rent</item>
+        <item>🏢 Office Rent</item>
+        <item>🏪 Shop Rent</item>
+        <item>📦 Storage Rent</item>
+    </string-array>
+
+    <!-- Subcategories for EMI -->
+    <string-array name="subcategory_emi">
+        <item>🏠 Home Loan</item>
+        <item>🚗 Vehicle Loan</item>
+        <item>💻 Personal Loan</item>
+        <item>📱 Device EMI</item>
+        <item>💳 Credit Card EMI</item>
+    </string-array>
+
+    <!-- Subcategories for Bonus -->
+    <string-array name="subcategory_bonus">
+        <item>💰 Performance Bonus</item>
+        <item>🎉 Festival Bonus</item>
+        <item>📈 Annual Bonus</item>
+        <item>🌟 Special Incentive</item>
+        <item>🎯 Target Achievement</item>
+        <item>📊 Quarterly Bonus</item>
+    </string-array>
+
+    <!-- Subcategories for Academic Fees -->
+    <string-array name="subcategory_academic_fees">
+        <item>📚 School Fees</item>
+        <item>🎓 College Fees</item>
+        <item>📖 Tuition Fees</item>
+        <item>🎨 Extra-curricular</item>
+        <item>📝 Exam Fees</item>
+        <item>🎒 Books  Supplies</item>
+    </string-array>
+
+    <!-- Subcategories for Home Maintenance -->
+    <string-array name="subcategory_home_maintenance">
+        <item>🧹 Cleaning</item>
+        <item>🔧 Repairs</item>
+        <item>🎨 Painting</item>
+        <item>🪑 Furniture</item>
+        <item>🔌 Electrical</item>
+        <item>🚰 Plumbing</item>
+        <item>🌡️ HVAC</item>
+        <item>🏡 Gardening</item>
+        <item>🔒 Security</item>
+    </string-array>
+
+    <!-- Subcategories for Loan Payments -->
+    <string-array name="subcategory_loan_payments">
+        <item>🏠 Home Loan</item>
+        <item>🚗 Vehicle Loan</item>
+        <item>💻 Personal Loan</item>
+        <item>📱 Device Loan</item>
+        <item>💳 Credit Card</item>
+        <item>📚 Education Loan</item>
+        <item>💼 Business Loan</item>
+    </string-array>
+
+    <!-- Subcategories for Electric Bill -->
+    <string-array name="subcategory_electric_bill">
+        <item>💡 Residential</item>
+        <item>🏢 Commercial</item>
+        <item>🌞 Solar</item>
+        <item>🔋 Generator</item>
+        <item>🏭 Industrial</item>
+    </string-array>
+
+    <!-- Subcategories for TV Bill -->
+    <string-array name="subcategory_tv_bill">
+        <item>📺 Cable TV</item>
+        <item>📡 DTH</item>
+        <item>🎬 Streaming Services</item>
+        <item>📱 IPTV</item>
+        <item>🌐 Internet TV</item>
+    </string-array>
+
+    <!-- Subcategories for Mobile Recharge -->
+    <string-array name="subcategory_mobile_recharge">
+        <item>📱 Prepaid</item>
+        <item>💳 Postpaid</item>
+        <item>📶 Data Pack</item>
+        <item>📞 International Calls</item>
+        <item>📲 Value Added Services</item>
+    </string-array>
+
+    <!-- Subcategories for Internet Bill -->
+    <string-array name="subcategory_internet_bill">
+        <item>🏠 Home Internet</item>
+        <item>🏢 Office Internet</item>
+        <item>📱 Mobile Data</item>
+        <item>🔄 Broadband</item>
+        <item>📡 Satellite Internet</item>
+        <item>🌐 Fiber Connection</item>
+    </string-array>
+
+    <string-array name="reminder_types">
+        <item>One-time</item>
+        <item>Monthly</item>
+        <item>Weekly</item>
+        <item>Yearly</item>
+        <item>Quarterly</item>
+    </string-array>
+
+    <string name="add_reminder">Add Reminder</string>
+</resources>

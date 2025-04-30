@@ -1,0 +1,49 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etReminderName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Reminder Name"
+        android:inputType="text"
+        android:padding="8dp" />
+
+    <Button
+        android:id="@+id/btnSetDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Date"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/yellow"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnSetTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Time"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/yellow"
+        android:textColor="@android:color/white" />
+
+    <Spinner
+        android:id="@+id/spinnerReminderType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnSaveReminder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Reminder"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/yellow"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>

@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="8dp">
+
+    <!-- Circular Goal Icon -->
+    <ImageView
+        android:id="@+id/imgGoalIcon"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@drawable/ic_savings"
+        android:scaleType="centerInside"
+        android:padding="10dp"/>
+
+    <!-- Goal Name -->
+    <TextView
+        android:id="@+id/tvGoalName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Goal Name"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginTop="4dp"/>
+</LinearLayout>

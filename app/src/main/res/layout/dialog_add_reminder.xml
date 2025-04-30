@@ -1,0 +1,50 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/yellow"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etReminderName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Reminder Name"
+        android:inputType="text"
+        android:textColor="@color/black"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/tvReminderDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Select Date"
+        android:padding="8dp"
+        android:background="@drawable/bg_edit_text"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:gravity="center_vertical" />
+
+    <TextView
+        android:id="@+id/tvReminderTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Select Time"
+        android:padding="8dp"
+        android:background="@drawable/bg_edit_text"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:layout_marginTop="8dp" />
+
+    <Spinner
+        android:id="@+id/spinnerRepeatType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints="select"
+        android:layout_marginTop="8dp"
+        android:padding="8dp"
+        android:background="@drawable/bg_edit_text" />
+
+</LinearLayout>

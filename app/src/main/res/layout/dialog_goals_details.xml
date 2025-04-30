@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="16dp">
+
+    <!-- Target Amount TextView -->
+    <TextView
+        android:id="@+id/textTargetAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Target Amount: ₹0.00"
+        android:textSize="16sp"
+        android:paddingBottom="5dp"
+        android:textColor="@android:color/black" />
+
+    <!-- Added Amount TextView -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/textAddedAmount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Monthly Contribution: ₹10000.0"
+            android:textSize="16sp"
+            android:textColor="@color/black" />
+
+        <ImageView
+            android:id="@+id/iconEditContribution"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_edit"
+            android:contentDescription="Edit Monthly Contribution"
+            android:padding="4dp"
+            android:tint="@color/black"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+
+
+    <!-- Months to Reach Goal -->
+    <TextView
+        android:id="@+id/textMonthsToGoal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Months to Reach Goal: 0"
+        android:paddingBottom="5dp"
+        android:textSize="16sp"
+        android:textColor="@android:color/black" />
+
+    <!-- Progress Bar for savings progress -->
+    <TextView
+        android:id="@+id/progress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Progress"
+        android:textSize="16sp"
+        android:paddingBottom="5dp"
+        android:textColor="@android:color/black" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:progress="40"
+        android:max="100"
+        android:progressDrawable="@android:drawable/progress_horizontal"/>
+
+</LinearLayout>
